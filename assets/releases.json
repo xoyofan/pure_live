@@ -14,7 +14,7 @@
       {
         "name": "ANDROID_SHA256SUM.txt",
         "size": "0.0mb",
-        "downloads": 440,
+        "downloads": 443,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.18/ANDROID_SHA256SUM.txt"
       },
       {
@@ -26,7 +26,7 @@
       {
         "name": "PureLive-3.1.18-4107-android-arm64-v8a",
         "size": "132.45mb",
-        "downloads": 3833,
+        "downloads": 3836,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.18/PureLive-3.1.18-4107-android-arm64-v8a-release.apk"
       },
       {
@@ -44,7 +44,7 @@
       {
         "name": "PureLive-3.1.18-4107-ios-arm64-trollstore.ipa",
         "size": "63.76mb",
-        "downloads": 281,
+        "downloads": 286,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.18/PureLive-3.1.18-4107-ios-arm64-trollstore.ipa"
       },
       {
@@ -92,13 +92,13 @@
       {
         "name": "PureLive-3.1.18-4107-windows-x64-setup.exe",
         "size": "62.86mb",
-        "downloads": 1607,
+        "downloads": 1609,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.18/PureLive-3.1.18-4107-windows-x64-setup.exe"
       },
       {
         "name": "PureLive-3.1.18-4107-windows-x64.msix",
         "size": "87.41mb",
-        "downloads": 166,
+        "downloads": 167,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.18/PureLive-3.1.18-4107-windows-x64.msix"
       }
     ]
@@ -150,7 +150,7 @@
       {
         "name": "ANDROID_SHA256SUM.txt",
         "size": "0.0mb",
-        "downloads": 891,
+        "downloads": 895,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.17/ANDROID_SHA256SUM.txt"
       },
       {
@@ -180,7 +180,7 @@
       {
         "name": "PureLive-3.1.17-4106-ios-arm64-trollstore.ipa",
         "size": "62.17mb",
-        "downloads": 605,
+        "downloads": 608,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.17/PureLive-3.1.17-4106-ios-arm64-trollstore.ipa"
       },
       {
@@ -242,7 +242,7 @@
       {
         "name": "ANDROID_SHA256SUM.txt",
         "size": "0.0mb",
-        "downloads": 326,
+        "downloads": 330,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.6/ANDROID_SHA256SUM.txt"
       },
       {
@@ -254,7 +254,7 @@
       {
         "name": "PureLive-3.1.6-4105-android-arm64-v8a",
         "size": "137.81mb",
-        "downloads": 1772,
+        "downloads": 1775,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.6/PureLive-3.1.6-4105-android-arm64-v8a-release.apk"
       },
       {
@@ -334,7 +334,7 @@
       {
         "name": "ANDROID_SHA256SUM.txt",
         "size": "0.0mb",
-        "downloads": 445,
+        "downloads": 449,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.5/ANDROID_SHA256SUM.txt"
       },
       {
@@ -426,7 +426,7 @@
       {
         "name": "ANDROID_SHA256SUM.txt",
         "size": "0.0mb",
-        "downloads": 721,
+        "downloads": 725,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.4/ANDROID_SHA256SUM.txt"
       },
       {
@@ -438,7 +438,7 @@
       {
         "name": "PureLive-3.1.4-4103-android-arm64-v8a",
         "size": "122.49mb",
-        "downloads": 6700,
+        "downloads": 6703,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.4/PureLive-3.1.4-4103-android-arm64-v8a-release.apk"
       },
       {
@@ -518,7 +518,7 @@
       {
         "name": "ANDROID_SHA256SUM.txt",
         "size": "0.0mb",
-        "downloads": 471,
+        "downloads": 475,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.3/ANDROID_SHA256SUM.txt"
       },
       {
@@ -610,7 +610,7 @@
       {
         "name": "ANDROID_SHA256SUM.txt",
         "size": "0.0mb",
-        "downloads": 800,
+        "downloads": 804,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.2/ANDROID_SHA256SUM.txt"
       },
       {
@@ -702,7 +702,7 @@
       {
         "name": "ANDROID_SHA256SUM.txt",
         "size": "0.0mb",
-        "downloads": 451,
+        "downloads": 454,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.1/ANDROID_SHA256SUM.txt"
       },
       {
@@ -794,7 +794,7 @@
       {
         "name": "ANDROID_SHA256SUM.txt",
         "size": "0.0mb",
-        "downloads": 390,
+        "downloads": 392,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.0/ANDROID_SHA256SUM.txt"
       },
       {
@@ -1732,7 +1732,7 @@
       {
         "name": "PureLive-2.7.0-4077-android-armeabi-v7a",
         "size": "101.61mb",
-        "downloads": 253,
+        "downloads": 254,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v2.7.0/PureLive-2.7.0-4077-android-armeabi-v7a-release.apk"
       },
       {
@@ -1824,7 +1824,7 @@
       {
         "name": "PureLive-2.6.0-4076-arm64-v8a",
         "size": "114.29mb",
-        "downloads": 1598,
+        "downloads": 1599,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v2.6.0/PureLive-2.6.0-4076-arm64-v8a-release.apk"
       },
       {
@@ -2332,7 +2332,7 @@
       {
         "name": "arm64-v8a",
         "size": "122.55mb",
-        "downloads": 1086,
+        "downloads": 1087,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v2.0.24/app-arm64-v8a-release.apk"
       },
       {
@@ -2388,7 +2388,7 @@
       {
         "name": "arm64-v8a",
         "size": "122.69mb",
-        "downloads": 6472,
+        "downloads": 6502,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v2.0.23/app-arm64-v8a-release.apk"
       },
       {
@@ -2444,7 +2444,7 @@
       {
         "name": "arm64-v8a",
         "size": "122.25mb",
-        "downloads": 14380,
+        "downloads": 14383,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v2.0.22/app-arm64-v8a-release.apk"
       },
       {
@@ -2544,7 +2544,7 @@
       {
         "name": "arm64-v8a",
         "size": "120.69mb",
-        "downloads": 4154,
+        "downloads": 4157,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v2.0.20/app-arm64-v8a-release.apk"
       },
       {
@@ -2866,7 +2866,7 @@
       {
         "name": "arm64-v8a",
         "size": "77.53mb",
-        "downloads": 4764,
+        "downloads": 4766,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v2.0.14/app-arm64-v8a-release.apk"
       },
       {
@@ -2916,13 +2916,13 @@
       {
         "name": "arm64-v8a",
         "size": "67.95mb",
-        "downloads": 944,
+        "downloads": 946,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v2.0.13/app-arm64-v8a-release.apk"
       },
       {
         "name": "armeabi-v7a",
         "size": "62.74mb",
-        "downloads": 216,
+        "downloads": 217,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v2.0.13/app-armeabi-v7a-release.apk"
       },
       {
@@ -3060,7 +3060,7 @@
       {
         "name": "arm64-v8a",
         "size": "67.57mb",
-        "downloads": 269,
+        "downloads": 270,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v2.0.10/app-arm64-v8a-release.apk"
       },
       {
@@ -3218,7 +3218,7 @@
       {
         "name": "arm64-v8a",
         "size": "67.37mb",
-        "downloads": 2333,
+        "downloads": 2334,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v2.0.6/app-arm64-v8a-release.apk"
       },
       {
@@ -3464,7 +3464,7 @@
       {
         "name": "arm64-v8a",
         "size": "59.21mb",
-        "downloads": 4072,
+        "downloads": 4073,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v2.0.0/app-arm64-v8a-release.apk"
       },
       {
@@ -3496,7 +3496,7 @@
       {
         "name": "arm64-v8a",
         "size": "54.64mb",
-        "downloads": 6762,
+        "downloads": 6763,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v1.9.9/app-arm64-v8a-release.apk"
       },
       {
@@ -3534,7 +3534,7 @@
       {
         "name": "arm64-v8a",
         "size": "54.62mb",
-        "downloads": 2196,
+        "downloads": 2197,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v1.9.8/app-arm64-v8a-release.apk"
       },
       {
@@ -3598,7 +3598,7 @@
       {
         "name": "arm64-v8a",
         "size": "31.67mb",
-        "downloads": 3359,
+        "downloads": 3360,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v1.9.5/app-arm64-v8a-release.apk"
       },
       {
@@ -3636,7 +3636,7 @@
       {
         "name": "arm64-v8a",
         "size": "31.68mb",
-        "downloads": 4783,
+        "downloads": 4784,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v1.9.4/app-arm64-v8a-release.apk"
       },
       {
@@ -3674,7 +3674,7 @@
       {
         "name": "arm64-v8a",
         "size": "31.65mb",
-        "downloads": 2063,
+        "downloads": 2064,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v1.9.3/app-arm64-v8a-release.apk"
       },
       {
@@ -3712,7 +3712,7 @@
       {
         "name": "arm64-v8a",
         "size": "31.66mb",
-        "downloads": 629,
+        "downloads": 630,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v1.9.2/app-arm64-v8a-release.apk"
       },
       {
@@ -3750,7 +3750,7 @@
       {
         "name": "arm64-v8a",
         "size": "31.66mb",
-        "downloads": 1445,
+        "downloads": 1446,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v1.9.1/app-arm64-v8a-release.apk"
       },
       {
@@ -3801,7 +3801,7 @@
       {
         "name": "arm64-v8a",
         "size": "29.76mb",
-        "downloads": 5241,
+        "downloads": 5242,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v1.8.9/app-arm64-v8a-release.apk"
       },
       {
@@ -3839,13 +3839,13 @@
       {
         "name": "arm64-v8a",
         "size": "29.76mb",
-        "downloads": 5399,
+        "downloads": 5402,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v1.8.8/app-arm64-v8a-release.apk"
       },
       {
         "name": "armeabi-v7a",
         "size": "28.95mb",
-        "downloads": 1031,
+        "downloads": 1032,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v1.8.8/app-armeabi-v7a-release.apk"
       },
       {
@@ -3877,7 +3877,7 @@
       {
         "name": "arm64-v8a",
         "size": "29.76mb",
-        "downloads": 620,
+        "downloads": 621,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v1.8.7/app-arm64-v8a-release.apk"
       },
       {
@@ -3915,7 +3915,7 @@
       {
         "name": "arm64-v8a",
         "size": "29.76mb",
-        "downloads": 1398,
+        "downloads": 1399,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v1.8.6/app-arm64-v8a-release.apk"
       },
       {
@@ -3953,7 +3953,7 @@
       {
         "name": "arm64-v8a",
         "size": "29.76mb",
-        "downloads": 2074,
+        "downloads": 2075,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v1.8.5/app-arm64-v8a-release.apk"
       },
       {
@@ -3991,7 +3991,7 @@
       {
         "name": "arm64-v8a",
         "size": "29.74mb",
-        "downloads": 3698,
+        "downloads": 3699,
         "url": "https://github.com/liuchuancong/pure_live/releases/download/v1.8.4/app-arm64-v8a-release.apk"
       },
       {
